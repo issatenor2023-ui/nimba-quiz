@@ -2,6 +2,8 @@
 
 Générateur de QCM **hors ligne** à partir d'un fichier PDF. Une seule page HTML, aucune dépendance externe, aucun serveur : tout est traité dans le navigateur.
 
+**Application en ligne :** https://issatenor2023-ui.github.io/nimba-quiz/
+
 ## Fonctionnalités
 
 - Chargement d'un PDF par glisser-déposer ou sélection de fichier
